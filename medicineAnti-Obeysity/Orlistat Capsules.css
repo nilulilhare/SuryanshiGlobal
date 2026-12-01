@@ -1,0 +1,120 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f8fafc;
+}
+.medicineDisplayitem{
+    display: flex;
+    flex-direction: row;
+    gap:50px;
+     background-color: #ffffff;
+     margin: 50px;
+}
+.MedicineContent{
+   background-color: #ffffff;
+   width:600px;
+}
+.MedicineContent p span{
+    color: rgb(15, 114, 114);
+    letter-spacing: 3px;
+    line-height: 1.7;
+    font-weight: bold;
+    font-size: 18px;
+   
+}
+.MedicineContent h1 span{
+    color: rgb(216, 219, 4);
+    letter-spacing: 3px;
+    line-height: 1.7;
+    font-weight: bold;
+}
+.MedicineContent h1{
+    font-size: 42px;
+    padding-left: 15px;
+
+}
+
+.MedicineContent p{
+    font-size: 18px;
+    color: #777;
+    padding: 10px;
+    padding-left: 0px;
+    line-height: 1.7;
+    padding-left: 15px;
+
+}
+
+.medicineImage{
+     width: 600px;
+     height: 500px;
+     /* border-radius: 30px; */
+     margin: 30px;
+     position:relative;
+     object-fit: cover;
+     overflow: hidden;
+       transition: .5s ease;
+}
+.medicineImage:hover{
+    transform: scale(1.12);
+}
+
+
+.medicineImage button{
+   top:120px;
+   left:15px;
+   position:absolute;
+   border-radius: 20px;
+   padding: 8px;
+   background-color:  rgb(15, 114, 114);
+   color: #ffffff;
+   border: none;
+    animation: buttonZoom 1.5s ease-in-out infinite;
+}
+
+@keyframes buttonZoom {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+.MedicineParaGraph  {
+    margin-left: 80px;
+  margin-right:80px;
+    background-color: #ffffff;
+   
+}
+.MedicineParaGraph h1{
+    color: rgb(15, 114, 114);
+    letter-spacing: 1px;
+    padding: 10px;
+}
+.MedicineParaGraph p {
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 15px;
+    color: #777;
+}
+.MedicineParaGraph h3{
+     color: rgb(15, 114, 114);
+    letter-spacing: 1px;
+    padding: 10px;
+
+}
+
+.MedicineParaGraph ul{
+   line-height: 1.5;
+    padding: 15px;
+     color: #777;
+}
+

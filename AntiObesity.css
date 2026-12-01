@@ -614,3 +614,27 @@ a{
     font-size: 12px;
     line-height: 1.6;
 }
+
+ /* Pagination */
+
+    .pagination {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 5px;
+
+        margin-top: 30px;
+        margin-bottom: 25px;
+    }
+
+    .pagination button {
+        width: 34px;
+        height: 34px;
+
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+
